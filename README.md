@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1120,50:0F172A,100:06B6D4&amp;height=160&amp;section=header&amp;text=Amir%20Mahdi%20Razi&amp;fontSize=38&amp;fontColor=F8FAFC&amp;animation=fadeIn&amp;fontAlignY=32&amp;desc=Backend%20Developer%20%7C%20Embedded%20Systems%20%26%20IoT&amp;descAlignY=52&amp;descSize=15" width="100%" alt="header"/>
-</div>
 
 <br/>
 
@@ -55,10 +52,7 @@ Always learning and improving.
 
 ### 📊 GitHub Analytics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmirMahdiRazi&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1120&amp;title_color=22D3EE&amp;icon_color=22D3EE&amp;text_color=94A3B8" height="165" alt="Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahdiRazi&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1120&amp;title_color=22D3EE&amp;text_color=94A3B8" height="165" alt="Languages"/>
-</div>
+
 
 <br/>
 
