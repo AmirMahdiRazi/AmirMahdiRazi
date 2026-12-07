@@ -1,25 +1,29 @@
 <div align="center">
-  
-  <!-- Animated Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=180&section=header&text=Amir%20Mahdi%20Razi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%7C%20Embedded%20Systems%20%26%20IoT&descAlignY=55&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1120,50:0F172A,100:06B6D4&amp;height=160&amp;section=header&amp;text=Amir%20Mahdi%20Razi&amp;fontSize=38&amp;fontColor=F8FAFC&amp;animation=fadeIn&amp;fontAlignY=32&amp;desc=Backend%20Developer%20%7C%20Embedded%20Systems%20%26%20IoT&amp;descAlignY=52&amp;descSize=15" width="100%" alt="header"/>
+</div>
 
-  <!-- Typing Effect -->
+<br/>
+
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Backend+Developer;Embedded+Systems+%26+IoT;Django+%7C+Python+%7C+Celery;Flutter+%26+ESP32;Building+Practical+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3200&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Backend+Developer;Django+%7C+Python+%7C+Celery;Embedded+Systems+%26+IoT;Flutter+%26+ESP32;Building+Practical+Solutions" alt="Typing SVG" />
   </a>
+</div>
 
-  <br/><br/>
+<br/>
 
-  <!-- Social / Contact Badges -->
+<div align="center">
   <a href="mailto:raziamirmahdi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-raziamirmahdi%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-raziamirmahdi%40gmail.com-0ea5e9?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
   </a>
+  &nbsp;
   <a href="https://github.com/AmirMahdiRazi">
-    <img src="https://img.shields.io/badge/GitHub-AmirMahdiRazi-1e293b?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-AmirMahdiRazi-1e293b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Location-Neyshabur%2C%20Iran-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Relocation-22c55e?style=for-the-badge" />
-
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Neyshabur%2C%20Iran-0f172a?style=for-the-badge&amp;logo=mapbox&amp;logoColor=white" alt="Location"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20to-Relocation-10b981?style=for-the-badge" alt="Relocation"/>
 </div>
 
 <br/>
@@ -28,38 +32,38 @@
 
 ### 👨‍💻 About Me
 
-Computer Engineering graduate with hands-on experience in **Backend Development** (Django) and **Embedded Systems / IoT** (ESP32, Arduino).  
+Computer Engineering graduate focused on **Backend Development** and **Embedded Systems / IoT**.
 
-Passionate about building practical, reliable solutions — from gold market platforms with live price scraping and digital wallets, to smart power management systems and QR-based attendance apps.
+I enjoy building real-world systems — from Django platforms with live data processing and background tasks, to hardware projects with ESP32/Arduino and complete PCB design.
 
-Always learning and staying up-to-date with modern technologies.
+Always learning and improving.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,redis,git,c,arduino,flutter,dart&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,django,redis,git,c,arduino,flutter,dart&amp;theme=dark" alt="Skills"/>
 </p>
 
-**Backend:** Django • Python • Celery • Redis • Gunicorn  
-**Mobile & Cross-platform:** Flutter • Dart  
-**Embedded / IoT:** ESP32 • Arduino • C • Hardware Design (Proteus)  
-**Others:** Git • REST APIs • Background Tasks • SMS Notifications
+**Backend** → Django • Python • Celery • Redis • Gunicorn  
+**Mobile** → Flutter • Dart  
+**Embedded** → ESP32 • Arduino • C • PCB Design (Proteus)  
+**Tools** → Git • REST APIs • SMS Integration
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AmirMahdiRazi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=c9d1d9" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahdiRazi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=c9d1d9" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AmirMahdiRazi&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1120&amp;title_color=22D3EE&amp;icon_color=22D3EE&amp;text_color=94A3B8" height="165" alt="Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahdiRazi&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0B1120&amp;title_color=22D3EE&amp;text_color=94A3B8" height="165" alt="Languages"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=AmirMahdiRazi&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+  <img src="https://streak-stats.demolab.com?user=AmirMahdiRazi&amp;theme=tokyonight&amp;hide_border=true&amp;background=0B1120&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE" alt="Streak"/>
 </div>
 
 ---
@@ -67,77 +71,66 @@ Always learning and staying up-to-date with modern technologies.
 ### 🚀 Featured Projects
 
 #### 🥇 Zarin Gold Market
-**Personal Django Project**  
-Complete gold market platform with:
-- User accounts + Digital Wallet
-- Cash ↔ Gold conversion with admin review workflow
-- Live gold price scraper
-- Background tasks with **Celery + Redis**
-- Production-ready (Gunicorn + WhiteNoise)
+Personal Django project — Full gold market platform  
+• User accounts + Digital Wallet  
+• Cash ↔ Gold conversion with admin review  
+• Live gold price scraper + Celery & Redis  
+• Production-ready (Gunicorn + WhiteNoise)
 
 #### ⚡ Smart Power Management System (ATS)
-**Arduino + Hardware**  
-Automatic Transfer Switch between city power and generator:
-- Safety protections
-- Automatic generator start/stop
-- Full status notifications via SMS
-- Manual control + PCB designed in Proteus (hardware built by myself)
+Arduino + Custom Hardware  
+• Automatic transfer switch (City power ↔ Generator)  
+• Safety protections + Automatic start/stop  
+• SMS status notifications  
+• Full PCB designed in Proteus (built by myself)
 
-#### 📱 Student Attendance System with QR Code
-**University Project · Flutter**  
-- Client (Student) + Server (Teacher) apps
-- Random QR code refreshing every 30 seconds + UUID to prevent fraud
-- Structured attendance export for instructors
+#### 📱 Student Attendance System (QR Code)
+University Project — Flutter  
+• Student + Teacher applications  
+• Dynamic QR (refreshes every 30s) + UUID anti-fraud  
+• Structured export for instructors
 
 #### 🕌 Automatic Azan Player
-**Military Service · Flutter**  
-- Automatic azan playback based on Neyshabur prayer times
-- Muezzin selection
-- Modular design for adding other cities
+Military Service — Flutter  
+• Automatic azan based on Neyshabur prayer times  
+• Muezzin selection + Modular city support
 
 #### 🎙️ Voice Dataset Collection App
-**Flutter · Android & Windows**  
-- Voice recording app for ML dataset (numbers 1 to 900)
-- Organized folder structure for 240 audio files
-- Cross-platform support
+Flutter (Android & Windows)  
+• Collecting ML dataset for numbers 1–900  
+• Organized structure for 240 audio files
 
 ---
 
-### 🎓 Education
+### 🎓 Education & Certificates
 
-**B.Sc. in Computer Engineering**  
-Semnan University, Iran · 2018 – 2023
+**B.Sc. Computer Engineering** — Semnan University (2018 – 2023)
 
----
-
-### 📜 Certificates & Honors
-
-- **Professional Project-Oriented Course in Backend Development with Django** – Quera College *(Perfect Score)*
-- CEH (Certified Ethical Hacker) – Maktabkhooneh
-- Data Analysis – Maktabkhooneh
-- Python Advanced – Maktabkhooneh
-- Git – Maktabkhooneh
-- **Exemplary Soldier for Creativity & Innovation (2025)**
+- Professional Django Backend Course — Quera College *(Perfect Score)*
+- CEH (Certified Ethical Hacker) — Maktabkhooneh
+- Data Analysis • Python Advanced • Git — Maktabkhooneh
+- Exemplary Soldier for Creativity & Innovation (2025)
 
 ---
 
-### 📬 Let's Connect
+### 📬 Connect with Me
 
 <p align="center">
   <a href="mailto:raziamirmahdi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"/>
   </a>
+  &nbsp;
   <a href="https://github.com/AmirMahdiRazi">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AmirMahdiRazi&style=flat-square&color=0ea5e9" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AmirMahdiRazi&amp;style=flat-square&amp;color=06B6D4" alt="Profile views"/>
 </p>
 
----
+<br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1120,50:0F172A,100:06B6D4&amp;height=90&amp;section=footer" width="100%" alt="footer"/>
 </div>
